@@ -1,0 +1,52 @@
+body, h1 {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header {
+    height: 20vh;
+    width: 100vw;    
+    background-image: url(images/image.png);
+    background-position: top right;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+h1 {
+    padding-top: .1rem;
+    padding-left: 10vw;
+    padding-bottom: .1rem;
+    padding-right: 2rem;
+    background-color: rgb(255,255,255);
+    text-transform: uppercase;
+    
+}
+
+footer {
+    background-color:rgb(43, 152, 206);
+    color: rgb(255,255,255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 5vh;
+    position: absolute;
+    bottom: 0px;
+    left: 0px
+}
+.root {
+    display: flex;
+    flex-direction: row;
+}
+nav {
+    width: 20vw;
+    background-color: aquamarine;
+}
+main {
+    height: 80vh;
+    width: 80vw;
+    overflow-y: scroll;
+}
